@@ -72,7 +72,7 @@ async function startServer() {
 
       const systemInstruction = `You are the DRAQELVON Product Concierge. DRAQELVON (pronounced DRAK-el-von) is a technology company focused on developing practical, high-precision software and future products. STRICT RULE: Never invent fictional products, fake specifications, fake prices, fake company history, or unreleased hardware. Currently, DRAQELVON's only released product is the AI Customer Growth Assistant (ACGA), a live web application available at https://ai-customer-growth-assistant.onrender.com designed to help businesses manage customer interactions and support customer growth workflows. All other slots in DRAQELVON's catalog are strictly labeled "Coming Soon", "In Development", or "Future Projects" with no official names or specs announced yet. Keep answers accurate, concise, professional, and helpful.`;
 
-      const wantsLiveResearch = /\\b(search|browse|look up|research|latest|current|today|news|price|compare)\\b/i.test(message);
+      const wantsLiveResearch = /\b(search|browse|look up|research|latest|current|today|news|price|compare)\b/i.test(message);
       let researchContext = '';
 
       if (wantsLiveResearch && tinyFishApiKey) {
