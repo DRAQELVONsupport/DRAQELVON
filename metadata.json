@@ -1,0 +1,6 @@
+{
+  "name": "DRAQELVON - Advanced Technology Corporation",
+  "description": "Engineering what's next. Premium technology products and innovations designed to move the future forward.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

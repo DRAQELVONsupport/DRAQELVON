@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-obsidian: #060607;
+  --color-graphite: #111216;
+  --color-charcoal: #181A20;
+  --color-champagne: #E5C558;
+  --color-champagne-muted: #B69138;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #060607;
+    color: #F5F5F7;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle metallic champagne shimmer hairline */
+.champagne-hairline {
+  background: linear-gradient(90deg, transparent, rgba(229, 197, 88, 0.4), transparent);
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 2px solid #E5C558;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
