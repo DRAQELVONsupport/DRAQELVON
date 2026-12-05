@@ -50,8 +50,9 @@ export const PRODUCTS: Product[] = [
     status: 'Released',
     websiteUrl: 'https://ai-customer-growth-assistant.onrender.com',
     pricingNote: 'Available on the live ACGA platform',
-    image: '/src/assets/images/product_acga_showcase_1796491233384.jpg',
+    image: 'https://d2ol7oe51mr4n9.cloudfront.net/user_349A4CKwWtlm47gqBIBifXvG9Rv/7f0ad12d-59fc-4779-85bc-ea4ce6ea187e.png',
     gallery: [
+      'https://d2ol7oe51mr4n9.cloudfront.net/user_349A4CKwWtlm47gqBIBifXvG9Rv/7f0ad12d-59fc-4779-85bc-ea4ce6ea187e.png',
       '/src/assets/images/product_acga_showcase_1796491233384.jpg',
       '/src/assets/images/hero_draqelvon_acga_1796491234185.jpg'
     ],
